@@ -1,4 +1,4 @@
-FROM alpine:3.25
+FROM alpine:3.25.1
 
 ARG ALPINE_PACKAGES="php85-iconv php85-pdo_mysql php85-pdo_pgsql php85-openssl php85-simplexml"
 ARG COMPOSER_PACKAGES="aws/aws-sdk-php google/cloud-storage"
